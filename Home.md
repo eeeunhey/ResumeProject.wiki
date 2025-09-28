@@ -4,6 +4,6 @@
 
 ## 🖥️ Frontend
 - [[FE-테스트|[FE] FE-테스트]]
-- [[FE-초기-셋팅|[FE Home tsx 셋팅](https://github.com/eeeunhey/ResumeProject/wiki/FE-Home-tsx-%EC%85%8B%ED%8C%85)]]
+- [[FE Home tsx 셋팅](https://github.com/eeeunhey/ResumeProject/wiki/FE-Home-tsx-%EC%85%8B%ED%8C%85)]]
 - [[FE-Home-tsx-셋팅|[FE] FE-Home-tsx-셋팅]]
 
