@@ -1,6 +1,6 @@
 # 📚 스터디 로그 (자동 인덱스)
 
-> 최신 업데이트: 2025-09-30 23:00 KST
+> 최신 업데이트: 2025-09-30 23:03 KST
 
 ## 🖥️ Frontend
 - **[FE]** [FE-테스트](https://github.com/eeeunhey/ResumeProject/wiki/FE-테스트)
@@ -14,6 +14,6 @@
 - **[FE]** [FE-Puter-js-셋팅](https://github.com/eeeunhey/ResumeProject/wiki/FE-Puter-js-셋팅)
 - **[FE]** [📂 Window.puter.fs](https://github.com/eeeunhey/ResumeProject/wiki/FE-Puter-js-설명)
 - **[FE]** [FE-Puter-d-ts-셋팅](https://github.com/eeeunhey/ResumeProject/wiki/FE-Puter-d-ts-셋팅)
-- **[FE]** [1) 바로 써먹는 “쉬운 버전” 코드](https://github.com/eeeunhey/ResumeProject/wiki/FE-Puter-d-ts-설명)
+- **[FE]** [puter.d.ts 인터페이스 설명](https://github.com/eeeunhey/ResumeProject/wiki/FE-Puter-d-ts-설명)
 - **[FE]** [📌 코드 설명](https://github.com/eeeunhey/ResumeProject/wiki/FE-Home-tsx-셋팅)
 

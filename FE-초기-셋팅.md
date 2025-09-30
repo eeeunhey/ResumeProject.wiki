@@ -6,7 +6,7 @@
 | --- | --- |
 | 분류 | FE |
 | 브랜치 | main |
-| 커밋 | [8b84f1c](https://github.com/eeeunhey/ResumeProject/commit/8b84f1c975218d302b48fe23b9ef3b3c28b08e5b) |
+| 커밋 | [b255d67](https://github.com/eeeunhey/ResumeProject/commit/b255d679290a1a2872e662d37ac3b5a7831c7b6f) |
 | 원본 코드 | `STUDYLOG/[FE] 초기 셋팅.md` |
 | PR |  |
 
