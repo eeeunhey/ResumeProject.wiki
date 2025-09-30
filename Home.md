@@ -1,6 +1,6 @@
 # 📚 스터디 로그 (자동 인덱스)
 
-> 최신 업데이트: 2025-09-30 19:04 KST
+> 최신 업데이트: 2025-09-30 22:50 KST
 
 ## 🖥️ Frontend
 - **[FE]** [FE-테스트](https://github.com/eeeunhey/ResumeProject/wiki/FE-테스트)
