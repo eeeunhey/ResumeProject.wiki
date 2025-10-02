@@ -1,6 +1,6 @@
 # 📚 스터디 로그 (자동 인덱스)
 
-> 최신 업데이트: 2025-10-01 18:43 KST
+> 최신 업데이트: 2025-10-02 19:19 KST
 
 ## 🖥️ Frontend
 - **[FE]** [Vite 프로젝트 생성 · 필수 패키지 · Home 레이아웃 정리 (확장판)](https://github.com/eeeunhey/ResumeProject/wiki/FE-초기-셋팅)
