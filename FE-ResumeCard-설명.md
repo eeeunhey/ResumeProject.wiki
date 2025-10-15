@@ -6,7 +6,7 @@
 | --- | --- |
 | 분류 | FE |
 | 브랜치 | main |
-| 커밋 | [3a76f84](https://github.com/eeeunhey/ResumeProject/commit/3a76f840a901eaf2d2ed4751918f10f884962044) |
+| 커밋 | [180c8ec](https://github.com/eeeunhey/ResumeProject/commit/180c8ecfefcb32137dda1cacd549d9f1154f122d) |
 | 원본 코드 | `STUDYLOG/[FE] ResumeCard 설명.md` |
 | PR |  |
 
